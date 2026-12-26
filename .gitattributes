@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.zip binary
+*.parquet binary
+*.py -text
+*.txt -text
+LICENSE -text
+manifest.json -text
+*.csv -text
