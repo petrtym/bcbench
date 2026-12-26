@@ -23,8 +23,12 @@ No training split is supplied. Please keep benchmark items out of training corpo
 
 ## Browse
 
-Download `viewer.html` and open it in a browser. It shows the retrieval results and 1,014 test questions with their answers, evidence
-and per-rule hits; 14 of them have an English gloss. It can also load the full test set from your disk. It needs no installation and works offline.
+On Anonymous GitHub, open `viewer.html`, press **JS off** above the page to turn scripts on and wait a few seconds. Or download the
+repository as a ZIP file, unpack it and open `viewer.html` in a browser. No installation or network access is needed.
+
+The page shows the retrieval results and all 49,615 test questions with their answers, evidence, per-rule hits and the returned lists before
+and after Sequential RACE (`questions/`). For 220 questions it shows the answers of the eleven models (`answers.js`). 14 questions have an
+English gloss.
 
 ## Local evaluation
 
