@@ -21,6 +21,11 @@ release along with the expert answers. Source links alone do not reproduce the e
 
 No training split is supplied. Please keep benchmark items out of training corpora.
 
+## Browse
+
+Download `viewer.html` and open it in a browser. It shows the retrieval results and 1,014 test questions with their answers, evidence
+and per-rule hits; 14 of them have an English gloss. It can also load the full test set from your disk. It needs no installation and works offline.
+
 ## Local evaluation
 
 Download or clone this repository. From its root, verify and unpack the JSONL files with Python 3.8+ (standard library only).
